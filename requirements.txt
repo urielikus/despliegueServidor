@@ -1,0 +1,9 @@
+# requirements.txt
+# Dependencias necesarias para el servidor backend
+# Instalar con: pip install -r requirements.txt
+
+# Framework web principal
+Flask==2.3.3
+
+# Nota: Para instalar todas las dependencias:
+# pip install -r requirements.txt
